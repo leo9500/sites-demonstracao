@@ -14,6 +14,7 @@ Sites de demonstração criados por **Leonardo Henrique | Soluções Digitais** 
 | Barbearia Estilo Masculino | `barbearia-estilo-masculino/` | Barbearia |
 | Premier Imóveis | `premier-imoveis/` | Imobiliária |
 | Pet & Cia | `pet-cia/` | Pet shop |
+| Mundo Cell | `mundo-cell/` | Loja de celulares |
 
 Cada pasta contém um `index.html` autocontido — é só abrir no navegador.
 
